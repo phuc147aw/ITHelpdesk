@@ -1,0 +1,42 @@
+{
+  "name": "it-helpdesk",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "A modern, production-ready portfolio theme built with Astro 5, Tailwind CSS 4, and Content Collections.",
+  "license": "MIT",
+  "author": "Dang Thanh Phuc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phuc147aw/ITHelpdesk.git"
+  },
+  "homepage": "https://phucdang.id.vn/",
+  "bugs": {
+    "url": "https://github.com/phuc147aw/ITHelpdesk/issues"
+  },
+  "keywords": [
+    "astro",
+    "portfolio",
+    "template",
+    "theme",
+    "tailwindcss",
+    "i18n",
+    "dark-mode",
+    "seo"
+  ],
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "astro": "^5.16.15",
+    "tailwindcss": "^4.1.18",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.19"
+  }
+}
+
